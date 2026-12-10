@@ -19,7 +19,7 @@ export function createPageSchema({ title, description, path, noindex = false }) 
         url: `${SITE_URL}/`,
         email: company.email,
         telephone: company.phone,
-        logo: `${SITE_URL}/social-preview.png`,
+        logo: `${SITE_URL}/favicon.svg`,
         sameAs: company.socialProfiles,
         contactPoint: {
           '@type': 'ContactPoint',

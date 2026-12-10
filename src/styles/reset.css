@@ -10,6 +10,11 @@ body {
   font: var(--fw-regular) var(--fs-body)/var(--lh-body) var(--font-brand);
   -webkit-font-smoothing: antialiased;
 }
+main,
+footer {
+  position: relative;
+  z-index: 1;
+}
 button,
 summary {
   cursor: pointer;

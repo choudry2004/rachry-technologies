@@ -4,6 +4,7 @@
 @import './typography.css';
 @import './utilities.css';
 @import '../components/layout/masthead.css';
+@import '../components/layout/background-line.css';
 @import '../components/sections/hero.css';
 @import '../components/sections/chapters.css';
 @import './editorial.css';

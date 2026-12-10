@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-10-31T12:54:33.479Z",
+  "checkedAt": "2026-12-10T17:22:04.302Z",
   "base": "https://rachrytechnolgies.in",
   "routes": [
     {
       "path": "/about",
       "status": 200,
-      "bytes": 46873,
+      "bytes": 42392,
       "title": "About Rachry Technologies | Products, Services &amp; Learning",
       "canonical": "https://rachrytechnolgies.in/about",
       "pass": true,
@@ -14,8 +14,8 @@
     {
       "path": "/contact",
       "status": 200,
-      "bytes": 26860,
-      "title": "Contact Rachry Technologies | Salem, Tamil Nadu",
+      "bytes": 25399,
+      "title": "Contact Rachry Technologies | Chennai, Tamil Nadu",
       "canonical": "https://rachrytechnolgies.in/contact",
       "pass": true,
       "hasPrerenderedHeading": true
@@ -23,8 +23,8 @@
     {
       "path": "/",
       "status": 200,
-      "bytes": 68284,
-      "title": "Rachry Technologies | Products, Software &amp; Learning",
+      "bytes": 52464,
+      "title": "Rachry Technologies | Software &amp; Digital Campus Solutions",
       "canonical": "https://rachrytechnolgies.in/",
       "pass": true,
       "hasPrerenderedHeading": true
@@ -32,7 +32,7 @@
     {
       "path": "/internship",
       "status": 200,
-      "bytes": 163380,
+      "bytes": 147328,
       "title": "Online Virtual Internship Program | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/internship",
       "pass": true,
@@ -41,7 +41,7 @@
     {
       "path": "/our-strategy",
       "status": 200,
-      "bytes": 46724,
+      "bytes": 35567,
       "title": "Our Strategy | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/our-strategy",
       "pass": true,
@@ -50,7 +50,7 @@
     {
       "path": "/privacy-policy",
       "status": 200,
-      "bytes": 22984,
+      "bytes": 21966,
       "title": "Privacy Policy | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/privacy-policy",
       "pass": true,
@@ -59,7 +59,7 @@
     {
       "path": "/terms-conditions",
       "status": 200,
-      "bytes": 23359,
+      "bytes": 22590,
       "title": "Terms &amp; Conditions | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/terms-conditions",
       "pass": true,
@@ -68,8 +68,8 @@
     {
       "path": "/services/creative-design",
       "status": 200,
-      "bytes": 46763,
-      "title": "Creative &amp; Design Services | Rachry Technologies, Salem",
+      "bytes": 38607,
+      "title": "Creative &amp; Design Services | Rachry Technologies, Chennai",
       "canonical": "https://rachrytechnolgies.in/services/creative-design",
       "pass": true,
       "hasPrerenderedHeading": true
@@ -77,8 +77,8 @@
     {
       "path": "/services/digital-marketing",
       "status": 200,
-      "bytes": 46945,
-      "title": "Digital Marketing Company in Salem | Rachry Technologies",
+      "bytes": 39956,
+      "title": "Digital Marketing Company in Chennai | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/digital-marketing",
       "pass": true,
       "hasPrerenderedHeading": true
@@ -86,8 +86,8 @@
     {
       "path": "/services/software-it",
       "status": 200,
-      "bytes": 49113,
-      "title": "Software Development Company in Salem | Rachry Technologies",
+      "bytes": 43103,
+      "title": "Software Development Company in Chennai | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/software-it",
       "pass": true,
       "hasPrerenderedHeading": true
@@ -95,8 +95,8 @@
     {
       "path": "/services/student-zone",
       "status": 200,
-      "bytes": 56251,
-      "title": "Software &amp; Digital Marketing Internships in Salem | Rachry Technologies",
+      "bytes": 48158,
+      "title": "Software &amp; Digital Marketing Internships | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/student-zone",
       "pass": true,
       "hasPrerenderedHeading": true

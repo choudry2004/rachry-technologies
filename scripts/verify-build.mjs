@@ -9,6 +9,9 @@ assert.equal(urls.length, pages.length);
 assert.equal(new Set(urls).size, pages.length);
 const titles = new Set();
 const descriptions = new Set();
+assert.ok(fs.existsSync('dist/favicon.svg'), 'Missing site favicon');
+const favicon = fs.readFileSync('dist/favicon.svg', 'utf8');
+assert.ok(favicon.includes('data:image/png;base64,'), 'Favicon must embed the approved brand mark');
 for (const url of urls) {
   const path = new URL(url).pathname;
   const file = path === '/' ? 'dist/index.html' : `dist${path}.html`;
@@ -28,6 +31,7 @@ for (const url of urls) {
   assert.equal(schema['@context'], 'https://schema.org');
   const organization = schema['@graph'].find((node) => node['@type'] === 'Organization');
   assert.equal(organization.legalName, company.legalName);
+  assert.equal(organization.logo, `${SITE_URL}/favicon.svg`);
   assert.equal(organization.identifier.value, company.cin);
   assert.deepEqual(organization.address, company.postalAddress);
   assert.deepEqual(organization.sameAs, company.socialProfiles);
