@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-10T17:22:04.302Z",
+  "checkedAt": "2026-12-10T17:26:09.831Z",
   "base": "https://rachrytechnolgies.in",
   "routes": [
     {
       "path": "/about",
       "status": 200,
-      "bytes": 42392,
+      "bytes": 42634,
       "title": "About Rachry Technologies | Products, Services &amp; Learning",
       "canonical": "https://rachrytechnolgies.in/about",
       "pass": true,
@@ -14,7 +14,7 @@
     {
       "path": "/contact",
       "status": 200,
-      "bytes": 25399,
+      "bytes": 25641,
       "title": "Contact Rachry Technologies | Chennai, Tamil Nadu",
       "canonical": "https://rachrytechnolgies.in/contact",
       "pass": true,
@@ -23,7 +23,7 @@
     {
       "path": "/",
       "status": 200,
-      "bytes": 52464,
+      "bytes": 52706,
       "title": "Rachry Technologies | Software &amp; Digital Campus Solutions",
       "canonical": "https://rachrytechnolgies.in/",
       "pass": true,
@@ -32,7 +32,7 @@
     {
       "path": "/internship",
       "status": 200,
-      "bytes": 147328,
+      "bytes": 147570,
       "title": "Online Virtual Internship Program | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/internship",
       "pass": true,
@@ -41,7 +41,7 @@
     {
       "path": "/our-strategy",
       "status": 200,
-      "bytes": 35567,
+      "bytes": 35809,
       "title": "Our Strategy | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/our-strategy",
       "pass": true,
@@ -50,7 +50,7 @@
     {
       "path": "/privacy-policy",
       "status": 200,
-      "bytes": 21966,
+      "bytes": 22208,
       "title": "Privacy Policy | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/privacy-policy",
       "pass": true,
@@ -59,7 +59,7 @@
     {
       "path": "/terms-conditions",
       "status": 200,
-      "bytes": 22590,
+      "bytes": 22832,
       "title": "Terms &amp; Conditions | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/terms-conditions",
       "pass": true,
@@ -68,7 +68,7 @@
     {
       "path": "/services/creative-design",
       "status": 200,
-      "bytes": 38607,
+      "bytes": 38849,
       "title": "Creative &amp; Design Services | Rachry Technologies, Chennai",
       "canonical": "https://rachrytechnolgies.in/services/creative-design",
       "pass": true,
@@ -77,7 +77,7 @@
     {
       "path": "/services/digital-marketing",
       "status": 200,
-      "bytes": 39956,
+      "bytes": 40198,
       "title": "Digital Marketing Company in Chennai | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/digital-marketing",
       "pass": true,
@@ -86,7 +86,7 @@
     {
       "path": "/services/software-it",
       "status": 200,
-      "bytes": 43103,
+      "bytes": 43345,
       "title": "Software Development Company in Chennai | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/software-it",
       "pass": true,
@@ -95,7 +95,7 @@
     {
       "path": "/services/student-zone",
       "status": 200,
-      "bytes": 48158,
+      "bytes": 48400,
       "title": "Software &amp; Digital Marketing Internships | Rachry Technologies",
       "canonical": "https://rachrytechnolgies.in/services/student-zone",
       "pass": true,
