@@ -1,0 +1,60 @@
+html {
+  color-scheme: light;
+  scroll-padding-top: var(--header);
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--fw-regular) var(--fs-body)/var(--lh-body) var(--font-brand);
+  -webkit-font-smoothing: antialiased;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+a,
+button,
+input,
+summary,
+select,
+textarea {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+::selection {
+  background: var(--accent);
+  color: white;
+}
+summary {
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+select {
+  appearance: none;
+}
+input[type='number'] {
+  appearance: textfield;
+}
+.skip-link {
+  position: fixed;
+  z-index: 99;
+  left: 1rem;
+  top: 0.5rem;
+  padding: 0.7rem 1.1rem;
+  background: var(--ink);
+  color: white;
+  transform: translateY(-150%);
+}
+.skip-link:focus {
+  transform: none;
+}

@@ -36,3 +36,13 @@ References used for implementation: https://react.dev/reference/react-dom/static
 
 
 Structure/content follow-up: see [REFACTOR-AND-CONTENT.md](REFACTOR-AND-CONTENT.md). Shared JSON-LD now lives in src/lib/seo-schema.js and public route loading in src/app/routes.jsx.
+
+## SEO update - 9 December 2026
+
+Shared Organization data includes the supplied legal name, CIN, incorporation date, registered office, existing social profiles and enquiry contact. Footer and schema use the same social URLs. Each page has a linked WebPage, AboutPage or ContactPage entity with language, website and breadcrumb references. Homepage metadata describes software development and digital marketing explicitly.
+
+Verification: build, lint, five unit tests and test:seo passed, including local HTTP 200/404 and canonical redirects. Automated checks now verify company identity, visible address, page types, social profiles and breadcrumb references. No deployment performed. Live retrieval through the web tool failed; production indexing and mobile performance are unverified.
+
+Pending owner inputs: priority services, customer types/areas, publishable projects/results, approved testimonials, package scope/pricing, internship terms, company social URLs, Search Console status and optional analytics measurement ID. After deployment validate public schema, submit the sitemap in Search Console and measure mobile Core Web Vitals. Registered office alone does not establish a staffed customer-facing office.
+
+References: https://developers.google.com/search/docs/appearance/structured-data/organization and https://developers.google.com/search/docs/appearance/core-web-vitals .

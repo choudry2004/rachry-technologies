@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './reset.css';
+@import './typography.css';
+@import './utilities.css';
+@import '../components/layout/masthead.css';
+@import '../components/sections/hero.css';
+@import '../components/sections/chapters.css';
+@import './editorial.css';
+@import '../components/animations/motion.css';
+@theme inline {
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-paper: var(--paper);
+  --color-canvas: var(--canvas);
+  --color-line: var(--line);
+  --color-tint: var(--tint);
+  --color-error: var(--error);
+}
+
+@theme inline {
+  --radius-xl: var(--radius-md);
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+}

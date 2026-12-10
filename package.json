@@ -5,15 +5,22 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/generate-seo.mjs && node scripts/verify-build.mjs",
-    "lint": "oxlint",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/generate-seo.mjs && node scripts/verify-build.mjs && npm run check:no-arrows",
+    "lint": "eslint . --max-warnings=0",
     "preview": "node scripts/preview.mjs",
     "test:seo": "node scripts/verify-build.mjs && node scripts/verify-http.mjs",
-    "test": "node --test",
-    "test:live": "node scripts/verify-live.mjs"
+    "test": "node --test && node scripts/check-no-arrows.mjs",
+    "test:live": "node scripts/verify-live.mjs",
+    "format": "prettier --write src scripts tests *.js *.json *.html README.md docs/ARCHITECTURE.md",
+    "format:check": "prettier --check src scripts tests *.js *.json *.html README.md docs/ARCHITECTURE.md",
+    "check:no-arrows": "node scripts/check-no-arrows.mjs",
+    "check:seo": "npm run test:seo",
+    "verify": "npm run format:check && npm run lint && npm run build && npm test && npm run check:seo"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
     "lucide-react": "^1.33.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
@@ -25,7 +32,11 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.4",
-    "oxlint": "^1.75.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "globals": "^14.0.0",
+    "prettier": "^3.10.2",
     "vite": "^8.2.0"
   }
 }

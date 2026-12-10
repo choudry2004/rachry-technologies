@@ -1,0 +1,142 @@
+.chapter-hero,
+.program-chapter,
+.missing-chapter {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--gap);
+  padding: var(--section) max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  border-bottom: 1px solid var(--line);
+}
+.chapter-hero > .relative.z-10,
+.program-chapter > .relative.z-10,
+.missing-copy {
+  grid-column: 1 / span 7;
+  grid-row: 1;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+.chapter-hero .mx-auto,
+.program-chapter .mx-auto {
+  margin-left: 0;
+}
+.chapter-hero > .sculpture,
+.chapter-mark,
+.program-stat {
+  grid-column: 9/-1;
+  grid-row: 1;
+  width: 100%;
+}
+.chapter-jump,
+.studio-link,
+.document-index a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.chapter-jump {
+  margin-top: 1rem;
+  min-height: 44px;
+}
+.chapter-mark {
+  aspect-ratio: 1.1;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: var(--tint);
+}
+.mark-float {
+  position: relative;
+  width: 60%;
+  aspect-ratio: 1;
+}
+.mark-float i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  transform: translateX(-12%);
+}
+.mark-float i:nth-child(2) {
+  transform: translateX(12%);
+}
+.mark-float i:nth-child(3) {
+  transform: translateY(-12%);
+}
+.mark-float i:nth-child(4) {
+  transform: translateY(12%);
+}
+.mark-layers i {
+  border-radius: 0;
+  rotate: 22deg;
+}
+.mark-echo i {
+  border-radius: 0 60% 60%;
+}
+.mark-break {
+  grid-column: 9/-1;
+}
+.program-stat {
+  padding: var(--gap);
+  background: var(--tint);
+  border-block: 1px solid var(--accent);
+  color: var(--accent);
+}
+.program-stat > div {
+  display: grid;
+  justify-items: start;
+}
+.count-reel {
+  font: 400 var(--fs-stat)/1 var(--font-display);
+}
+.count-window {
+  display: inline-block;
+  overflow: hidden;
+  height: 1em;
+}
+.count-strip,
+.count-strip > span {
+  display: block;
+  height: 1em;
+}
+.count-strip {
+  transform: translateY(calc(var(--digit) * -1em));
+}
+.document-page > section {
+  max-width: 68rem;
+  padding-top: var(--section);
+}
+.document-page > section > div:first-child {
+  align-items: start;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2rem;
+}
+.document-index {
+  margin-block: 2rem;
+  border-block: 1px solid var(--line);
+  padding-block: 1rem;
+}
+.document-index ol {
+  columns: 2;
+  list-style: decimal inside;
+  margin: 1rem;
+}
+.document-page section[id] {
+  max-width: 74ch;
+  padding-block: 0.75rem;
+}
+.document-page a {
+  overflow-wrap: anywhere;
+}
+main {
+  counter-reset: chapter;
+}

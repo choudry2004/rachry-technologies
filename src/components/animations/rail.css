@@ -1,0 +1,54 @@
+.card-rail {
+  max-width: 75rem;
+  margin-inline: auto;
+}
+.rail-controls {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+.rail-controls button {
+  display: grid;
+  place-items: center;
+  padding-inline: 1rem;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+}
+.rail-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.rail-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(230px, 32%);
+  gap: 1rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 5px 3px 15px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+.rail-track article {
+  scroll-snap-align: start;
+}
+.rail-track:focus-visible {
+  outline-offset: 3px;
+}
+@media (max-width: 850px) {
+  .rail-track {
+    grid-auto-columns: 52%;
+  }
+}
+@media (max-width: 580px) {
+  .rail-track {
+    grid-auto-columns: 83%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail-track {
+    scroll-behavior: auto;
+  }
+}

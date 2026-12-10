@@ -1,0 +1,83 @@
+:root {
+  --paper: #faf8f2;
+  --canvas: #fffefa;
+  --ink: #222522;
+  --muted: #555c57;
+  --line: #d7d6ca;
+  --accent: #263fb0;
+  --tint: #e9edf9;
+  --error: #923a2b;
+  --on-accent: #fff;
+  --icon-color: var(--accent);
+  --font-brand: Inter, sans-serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --fs-display: clamp(4.3rem, 9vw, 9.8rem);
+  --fs-h1: clamp(3.2rem, 6.4vw, 7rem);
+  --fs-h2: clamp(2.4rem, 4.45vw, 4.9rem);
+  --fs-h3: clamp(1.45rem, 2.1vw, 2.25rem);
+  --fs-h4: clamp(1.12rem, 1.4vw, 1.45rem);
+  --fs-body: clamp(1rem, 1.03vw, 1.09rem);
+  --fs-small: clamp(0.88rem, 0.93vw, 0.98rem);
+  --fs-caption: clamp(0.72rem, 0.77vw, 0.82rem);
+  --fs-control: var(--fs-small);
+  --fs-figure: var(--fs-h3);
+  --fs-stat: var(--fs-display);
+  --fs-invite: var(--fs-h2);
+  --lh-title: 1.02;
+  --lh-heading: 1.12;
+  --lh-body: 1.65;
+  --lh-ui: 1.4;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-heading: 600;
+  --fw-bold: 700;
+  --gutter: clamp(1.25rem, 5.4vw, 6.5rem);
+  --section: clamp(3.75rem, 7vw, 7.75rem);
+  --gap: clamp(1rem, 2.1vw, 2.6rem);
+  --container: 90rem;
+  --header: clamp(4rem, 5.4vw, 5.3rem);
+  --radius-sm: 0.3rem;
+  --radius-md: 0.55rem;
+  --radius-lg: 0.85rem;
+  --radius-pill: 100rem;
+  --shadow: 0 2px 4px #24232108, 0 14px 32px #24232109;
+  --ease: cubic-bezier(0.2, 0.72, 0.23, 1);
+  --fast: 180ms;
+  --slow: 650ms;
+  --z-nav: 50;
+  --z-motion: 70;
+  --icon-size: 20px;
+  --icon-feature: 24px;
+  --icon-stroke: 1.65;
+}
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrument-serif-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('/fonts/instrument-serif-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* The contrast band remaps the shared palette and keeps the same type system. */
+footer {
+  --paper: #232923;
+  --canvas: #303830;
+  --ink: #fffefa;
+  --muted: #d0d3c8;
+  --line: #61695f;
+  --accent: #c4cffc;
+  --tint: #363f35;
+  --icon-color: var(--accent);
+}

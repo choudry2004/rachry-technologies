@@ -1,0 +1,161 @@
+.ui-button,
+.primary-action,
+main :is(a, button).rounded-full.bg-tint,
+footer a.rounded-full.bg-tint {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--paper);
+  font: 600 var(--fs-control)/1.4 var(--font-brand);
+  overflow: hidden;
+  isolation: isolate;
+}
+.ui-button[data-tone='quiet'] {
+  background: transparent;
+  color: var(--accent);
+}
+.ui-button:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink);
+  transform: translateY(105%);
+  transition: transform 0.3s var(--ease);
+}
+.ui-button:is(:hover, :focus-visible):before {
+  transform: none;
+}
+.ui-button:is(:hover, :focus-visible) {
+  color: var(--paper);
+}
+.roll-window {
+  display: inline-grid;
+  overflow: clip;
+}
+.roll-label,
+.roll-echo {
+  grid-area: 1/1;
+  transition: transform 0.3s var(--ease);
+}
+.roll-echo {
+  transform: translateY(110%);
+}
+.ui-button:hover .roll-label {
+  transform: translateY(-110%);
+}
+.ui-button:hover .roll-echo {
+  transform: none;
+}
+.lucide {
+  color: var(--icon-color);
+}
+.value-badge,
+.ui-badge {
+  color: var(--accent);
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font: 600 var(--fs-small)/1 var(--font-brand);
+}
+:where(a):hover {
+  text-underline-offset: 0.3em;
+  text-decoration: underline;
+}
+.ui-button:hover {
+  text-decoration: none;
+}
+form :is(select, input:not([type='checkbox']):not([type='file']), textarea) {
+  background: var(--canvas);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  min-height: 44px;
+  padding: 0.7rem 0.9rem;
+}
+form [aria-invalid='true'] {
+  border-color: var(--error);
+}
+form label {
+  display: inline-block;
+  transform-origin: left;
+  transition: transform var(--fast) var(--ease);
+}
+form div:focus-within > label {
+  transform: translateY(-2px);
+  color: var(--accent);
+}
+[role='alert'] {
+  color: var(--error);
+}
+.select-mark {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--accent);
+}
+.disclosure-mark:before,
+summary:not(:has(.disclosure-mark)):after {
+  content: '+';
+  color: var(--accent);
+  float: right;
+}
+details[open] > summary .disclosure-mark:before,
+details[open] > summary:not(:has(.disclosure-mark)):after {
+  content: '−';
+}
+.ui-card {
+  padding: var(--gap);
+}
+.ui-fields {
+  display: grid;
+  gap: 0.4rem;
+}
+.ui-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.ui-tabs button[aria-selected='true'] {
+  text-decoration: underline;
+  color: var(--accent);
+}
+
+.contact-fields,
+.fields-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+.ui-fields {
+  min-width: 0;
+}
+.ui-fields :is(input, select, textarea) {
+  width: 100%;
+}
+.ui-fields select {
+  padding-right: 2.2rem;
+}
+.ui-fields label {
+  color: var(--muted);
+}
+@media (min-width: 640px) {
+  .contact-fields,
+  .fields-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .contact-fields > .ui-fields:nth-child(n + 3) {
+    grid-column: 1/-1;
+  }
+}
+form div:has(> #resume-upload:focus-visible) > label:last-of-type {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

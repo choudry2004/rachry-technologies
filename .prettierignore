@@ -1,0 +1,7 @@
+dist
+dist-ssr
+tmp
+node_modules
+public
+package-lock.json
+docs/LIVE-SEO-AUDIT.json

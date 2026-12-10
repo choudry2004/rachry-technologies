@@ -1,0 +1,31 @@
+export const copy = {
+  applicationSentForProcessing: 'Application sent for processing',
+  yourBrowserHasSentTheApplicationTo:
+    'Your browser has sent the application to Google Forms. Receipt cannot be verified here. Please contact team@rachrytechnolgies.in to confirm before making any payment.',
+  internshipApplicationDetails: 'Internship application details',
+  fullName: 'Full Name',
+  yourFullName: 'Your full name',
+  emailAddress: 'Email Address',
+  youExampleCom: 'you@example.com',
+  whatsappNumber: 'WhatsApp Number',
+  item919876543210: '+91 98765 43210',
+  collegeInstitutionName: 'College / Institution Name',
+  institutionOrNAIfNotStudying: 'Institution, or N/A if not studying',
+  courseDepartment: 'Course / Department',
+  yourCourseOrNAIfNot: 'Your course, or N/A if not applicable',
+  yearOfStudy: 'Year of Study',
+  selectYear: 'Select year',
+  internshipDomain: 'Internship Domain',
+  selectADomain: 'Select a domain',
+  internshipDuration: 'Internship Duration',
+  selectDuration: 'Select duration',
+  applyByEmail: 'Apply by email',
+  programFee: 'Program fee: ',
+  noPaymentIsTakenOnThisPage: '. No payment is taken on this page.',
+  forThisDomainOrDurationEmailYour:
+    'For this domain or duration, email your preferred plan and contact details to our team. You can also ',
+  enquireOnWhatsapp: 'enquire on WhatsApp',
+  graduatesCanEnterNAForInstitution:
+    'Graduates can enter N/A for institution/course where appropriate. If the study options do not describe you, ',
+  contactUsDirectlyToApply: 'contact us directly to apply',
+};

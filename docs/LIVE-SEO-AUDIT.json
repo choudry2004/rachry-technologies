@@ -1,144 +1,143 @@
 {
-  "checkedAt": "2026-10-31T12:30:27.603Z",
+  "checkedAt": "2026-10-31T12:54:33.479Z",
   "base": "https://rachrytechnolgies.in",
   "routes": [
     {
       "path": "/about",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 46873,
+      "title": "About Rachry Technologies | Products, Services &amp; Learning",
+      "canonical": "https://rachrytechnolgies.in/about",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/contact",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 26860,
+      "title": "Contact Rachry Technologies | Salem, Tamil Nadu",
+      "canonical": "https://rachrytechnolgies.in/contact",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
+      "bytes": 68284,
+      "title": "Rachry Technologies | Products, Software &amp; Learning",
       "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/internship",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 163380,
+      "title": "Online Virtual Internship Program | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/internship",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/our-strategy",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 46724,
+      "title": "Our Strategy | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/our-strategy",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/privacy-policy",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 22984,
+      "title": "Privacy Policy | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/privacy-policy",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/terms-conditions",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 23359,
+      "title": "Terms &amp; Conditions | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/terms-conditions",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/services/creative-design",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 46763,
+      "title": "Creative &amp; Design Services | Rachry Technologies, Salem",
+      "canonical": "https://rachrytechnolgies.in/services/creative-design",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/services/digital-marketing",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 46945,
+      "title": "Digital Marketing Company in Salem | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/services/digital-marketing",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/services/software-it",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 49113,
+      "title": "Software Development Company in Salem | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/services/software-it",
+      "pass": true,
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/services/student-zone",
       "status": 200,
-      "bytes": 1336,
-      "title": "Rachry Technologies | Software, Digital Marketing & IT Solutions",
-      "canonical": "https://rachrytechnolgies.in/",
-      "pass": false,
-      "hasPrerenderedHeading": false
+      "bytes": 56251,
+      "title": "Software &amp; Digital Marketing Internships in Salem | Rachry Technologies",
+      "canonical": "https://rachrytechnolgies.in/services/student-zone",
+      "pass": true,
+      "hasPrerenderedHeading": true
     }
   ],
-  "contactEmailVisibleInSource": false,
+  "contactEmailVisibleInSource": true,
   "sitemap": {
     "status": 200,
     "urls": [
+      "https://rachrytechnolgies.in/about",
+      "https://rachrytechnolgies.in/contact",
       "https://rachrytechnolgies.in/",
-      "https://rachrytechnolgies.in/services/software-it",
+      "https://rachrytechnolgies.in/internship",
+      "https://rachrytechnolgies.in/our-strategy",
+      "https://rachrytechnolgies.in/privacy-policy",
+      "https://rachrytechnolgies.in/terms-conditions",
       "https://rachrytechnolgies.in/services/creative-design",
       "https://rachrytechnolgies.in/services/digital-marketing",
-      "https://rachrytechnolgies.in/services/student-zone",
-      "https://rachrytechnolgies.in/about",
-      "https://rachrytechnolgies.in/our-strategy",
-      "https://rachrytechnolgies.in/contact"
+      "https://rachrytechnolgies.in/services/software-it",
+      "https://rachrytechnolgies.in/services/student-zone"
     ],
-    "missing": [
-      "/internship",
-      "/privacy-policy",
-      "/terms-conditions"
-    ]
+    "missing": []
   },
   "robots": {
     "status": 200,
     "content": "User-agent: *\nAllow: /\n\nSitemap: https://rachrytechnolgies.in/sitemap.xml"
   },
   "missingUrl": {
-    "status": 200,
-    "pass": false
+    "status": 404,
+    "pass": true
   },
   "botUserAgentChecks": [
     {
       "path": "/contact",
       "status": 200,
-      "hasPrerenderedHeading": false
+      "hasPrerenderedHeading": true
     },
     {
       "path": "/internship",
       "status": 200,
-      "hasPrerenderedHeading": false
+      "hasPrerenderedHeading": true
     }
   ],
   "limits": "A user-agent check is not proof that actual OpenAI crawler IPs are allowed; verify host logs. No Search Console or indexing account access is tested."
