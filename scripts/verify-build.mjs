@@ -7,6 +7,7 @@ const sitemap = fs.readFileSync('dist/sitemap.xml', 'utf8');
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 assert.equal(urls.length, pages.length);
 assert.equal(new Set(urls).size, pages.length);
+assert.deepEqual([...urls].sort(), pages.map((page) => SITE_URL + page.path).sort());
 const titles = new Set();
 const descriptions = new Set();
 assert.ok(fs.existsSync('dist/favicon.svg'), 'Missing site favicon');
@@ -47,12 +48,16 @@ for (const url of urls) {
   if (webpage.breadcrumb)
     assert.ok(graphIds.has(webpage.breadcrumb['@id']), `Missing breadcrumb target: ${path}`);
   assert.ok(html.includes('twitter:card'));
-  assert.ok(html.includes('og:image'));
+  assert.ok(html.includes(`property="og:url" content="${url}"`), file);
+  const image = SITE_URL + '/social-preview.png';
+  assert.ok(html.includes(`property="og:image" content="${image}"`), file);
+  assert.ok(html.includes(`name="twitter:image" content="${image}"`), file);
+  assert.equal(organization.url, SITE_URL + '/');
+  const website = schema['@graph'].find((node) => node['@type'] === 'WebSite');
+  assert.equal(website.url, SITE_URL + '/');
 }
 assert.ok(!sitemap.includes('/404'));
-assert.ok(
-  fs.readFileSync('dist/robots.txt', 'utf8').includes('https://rachrytechnolgies.in/sitemap.xml'),
-);
+assert.ok(fs.readFileSync('dist/robots.txt', 'utf8').includes(`${SITE_URL}/sitemap.xml`));
 console.log(
   'PASS: 11 unique route heads, canonicals, JSON-LD, sharing metadata, sitemap and robots.',
 );
@@ -74,7 +79,7 @@ for (const url of urls) {
     const targetFile =
       target === '/'
         ? 'dist/index.html'
-        : urls.includes('https://rachrytechnolgies.in' + target)
+        : urls.includes(SITE_URL + target)
           ? `dist${target}.html`
           : 'dist' + target;
     assert.ok(fs.existsSync(targetFile), `Missing target: ${path} ${value}`);

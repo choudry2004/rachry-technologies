@@ -2,6 +2,8 @@
 
 A React and Vite studio website with statically rendered HTML for each public URL. Node.js 22.12 or later is required.
 
+Official website: https://www.rachrytechnologies.com/
+
 ## Local setup
 
 ```sh

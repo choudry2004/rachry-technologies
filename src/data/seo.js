@@ -1,5 +1,5 @@
 // Canonical metadata for static generation and client navigation.
-export const SITE_URL = 'https://rachrytechnolgies.in';
+export const SITE_URL = 'https://www.rachrytechnologies.com';
 export const pages = [
   {
     title: 'About Rachry Technologies | Products, Services & Learning',

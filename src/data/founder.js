@@ -1,26 +1,29 @@
 import founderPhoto from '@/assets/profile.png';
+
+import { SITE_URL } from './seo.js';
+
 export const FOUNDER_SCHEMA = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': 'https://rachrytechnolgies.in/#organization',
+      '@id': `${SITE_URL}/#organization`,
       name: 'Rachry Technologies',
-      url: 'https://rachrytechnolgies.in/',
+      url: `${SITE_URL}/`,
       founder: {
-        '@id': 'https://rachrytechnolgies.in/about#founder',
+        '@id': `${SITE_URL}/about#founder`,
       },
     },
     {
       '@type': 'Person',
-      '@id': 'https://rachrytechnolgies.in/about#founder',
+      '@id': `${SITE_URL}/about#founder`,
       name: 'Choudry R',
       sameAs: ['https://www.linkedin.com/in/choudry-raj-9b2121268/'],
-      image: new URL(founderPhoto, 'https://rachrytechnolgies.in/').href,
+      image: new URL(founderPhoto, `${SITE_URL}/`).href,
       jobTitle: 'Founder',
-      url: 'https://rachrytechnolgies.in/about',
+      url: `${SITE_URL}/about`,
       worksFor: {
-        '@id': 'https://rachrytechnolgies.in/#organization',
+        '@id': `${SITE_URL}/#organization`,
       },
     },
   ],

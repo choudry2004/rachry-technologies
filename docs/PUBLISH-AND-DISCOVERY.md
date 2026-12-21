@@ -21,7 +21,7 @@ The assistant can then inspect the project, review changes, create a preview, an
 
 ## Step 2 — Deploy through the existing project
 
-1. In Vercel, open the project already serving rachrytechnolgies.in.
+1. In Vercel, open the project already serving www.rachrytechnologies.com.
 2. Confirm its Git repository is choudry2004/rachry-technologies and identify its actual Production Branch before pushing. Local checkout is main, but remote hosting settings have not been inspected.
 3. Confirm root directory points at this application, Build Command is npm run build, Output Directory is dist. Keep existing environment settings; no new private secrets are required for this static build. Use a Node version supported by the installed Vite release.
 4. Review local changes and run npm.cmd run lint, npm.cmd test, npm.cmd run build, npm.cmd run test:seo.
@@ -33,9 +33,9 @@ The assistant can then inspect the project, review changes, create a preview, an
 
 1. Open https://search.google.com/search-console/ using the company's owner Google account.
 2. If this website already exists as a verified property, select it; do not create unnecessary duplicates.
-3. Otherwise add a URL-prefix property for exactly https://rachrytechnolgies.in/ and choose HTML file verification. A verification file already exists at public/google24646795e4451460.html, but it is valid for your account only if Google's displayed challenge matches. Do not assume ownership is verified just because a file exists.
+3. Otherwise add a URL-prefix property for exactly https://www.rachrytechnologies.com/ and choose HTML file verification. A verification file already exists at public/google24646795e4451460.html, but it is valid for your account only if Google's displayed challenge matches. Do not assume ownership is verified just because a file exists.
 4. If Google provides a different verification HTML file, give that file to the assistant for placement in public, then deploy it and click Verify yourself. Preserve any existing valid verification files. Alternatively use a Domain property and complete the exact DNS TXT challenge yourself; do not change unrelated DNS records.
-5. After verification, open Sitemaps and submit https://rachrytechnolgies.in/sitemap.xml.
+5. After verification, open Sitemaps and submit https://www.rachrytechnologies.com/sitemap.xml.
 6. Inspect the homepage, /contact and /internship through URL Inspection. Use Test live URL; if the pages are accessible and indexable, request indexing. Do not repeat submissions continuously. Indexing is not guaranteed by a request.
 7. Share non-sensitive status/error text with the assistant if anything fails. Do not share account credentials.
 
@@ -43,7 +43,7 @@ The assistant can then inspect the project, review changes, create a preview, an
 
 1. Open https://www.bing.com/webmasters/ and sign in.
 2. Add the existing site. If the interface offers import from your verified Search Console property, use that flow; otherwise follow Bing's exact verification challenge.
-3. Submit https://rachrytechnolgies.in/sitemap.xml under Sitemaps.
+3. Submit https://www.rachrytechnologies.com/sitemap.xml under Sitemaps.
 4. Inspect/submit the homepage, contact and internship URLs using the available URL tools. This aids Bing discovery; it is not a ChatGPT listing guarantee.
 
 ## Step 5 — OpenAI crawler access

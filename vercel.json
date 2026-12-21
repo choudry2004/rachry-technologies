@@ -30,10 +30,32 @@
       "has": [
         {
           "type": "host",
+          "value": "rachrytechnolgies.in"
+        }
+      ],
+      "destination": "https://www.rachrytechnologies.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
           "value": "www.rachrytechnolgies.in"
         }
       ],
-      "destination": "https://rachrytechnolgies.in/:path*",
+      "destination": "https://www.rachrytechnologies.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "rachrytechnologies.com"
+        }
+      ],
+      "destination": "https://www.rachrytechnologies.com/:path*",
       "permanent": true
     }
   ]
