@@ -1,4 +1,5 @@
 import { Target, Users } from 'lucide-react';
+import { useState } from 'react';
 
 import IconBox from '@/components/sections/internship-page/IconBox.jsx';
 import Section from '@/components/sections/internship-page/Section.jsx';
@@ -8,15 +9,35 @@ import { Heading as UiHeading, Icon as UiIcon } from '@/components/ui';
 import { copy } from '@/data/copy/internship-page.js';
 import { DOMAINS } from '@/data/internship.js';
 export default function Domains({ selectedDomain, onSelectDomain }) {
+  const [filter, setFilter] = useState('');
+  const matches = DOMAINS.filter((d) =>
+    [d.name, ...d.skills].join(' ').toLowerCase().includes(filter.trim().toLowerCase()),
+  );
   return (
     <Section id="domains">
       <SectionHeading
         eyebrow={copy.domains}
         title={copy.chooseYourDomain}
-        subtitle={copy.tenDomainsEachWithMentorSupportAnd}
+        subtitle={copy.domainAvailability}
       />
+      <div className="mx-auto mt-8 max-w-xl">
+        <label htmlFor="domain-filter" className="type-label">
+          Find a domain or skill
+        </label>
+        <input
+          id="domain-filter"
+          type="search"
+          value={filter}
+          onChange={(e) => setFilter(e.target.value)}
+          placeholder="Try Python, Excel or design"
+          className="mt-2 w-full rounded-xl border border-line bg-canvas px-4 py-3"
+        />
+        <p role="status" className="type-small mt-2 text-muted">
+          {matches.length} of {DOMAINS.length} domains
+        </p>
+      </div>
       <div className="mt-10 grid grid-cols-1 gap-5 sm:mt-14 md:grid-cols-2 md:gap-6">
-        {DOMAINS.map((domain) => {
+        {matches.map((domain) => {
           const isSelected = selectedDomain === domain.name;
           return (
             <article
@@ -58,7 +79,11 @@ export default function Domains({ selectedDomain, onSelectDomain }) {
                 </p>
                 <p className="flex items-start gap-2.5 text-muted">
                   <UiIcon symbol={Users} className="mt-0.5 shrink-0" aria-hidden="true" />
-                  <span>{copy.mentorSupportIncluded}</span>
+                  <span>
+                    {domain.enquiryOnly
+                      ? 'New track - Confirm availability'
+                      : copy.mentorSupportIncluded}
+                  </span>
                 </p>
               </div>
 
@@ -71,7 +96,11 @@ export default function Domains({ selectedDomain, onSelectDomain }) {
                 }}
                 className="type-control mt-6 inline-flex w-full items-center justify-center rounded-full border border-line px-5 py-3 text-muted transition hover:border-accent/50 hover:text-ink sm:w-auto sm:self-start"
               >
-                {isSelected ? 'Selected — Continue to Apply' : 'Apply for this domain'}
+                {isSelected
+                  ? 'Selected — Continue to Apply'
+                  : domain.enquiryOnly
+                    ? 'Enquire about this domain'
+                    : 'Apply for this domain'}
               </button>
             </article>
           );

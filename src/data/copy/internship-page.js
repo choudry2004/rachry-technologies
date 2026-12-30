@@ -5,7 +5,7 @@ export const copy = {
   buildProjects: 'Build Projects.',
   buildYourCareer: 'Build Your Career.',
   aPracticalVirtualInternshipProgramDesignedFor:
-    '. A practical virtual internship program designed for students and beginners — from fundamentals to AI-assisted real-world project development, with mentor support, practical project experience, professional certification and career support.',
+    '. Join our online, fee-based Guided Project Training Program. Students from any degree and year, freshers and beginners can join. Training does not include a stipend.',
   applyForInternship: 'Apply for Internship',
   exploreProgram: 'Explore Program',
   whoCanJoin: 'Who Can Join',
@@ -25,8 +25,8 @@ export const copy = {
     'AI is a tool that supports your learning. It is not a shortcut — you still learn, understand and build.',
   domains: 'Domains',
   chooseYourDomain: 'Choose Your Domain',
-  tenDomainsEachWithMentorSupportAnd:
-    'Ten domains, each with mentor support and a practical project.',
+  domainAvailability:
+    'Explore 20 domains. The eight new tracks are open for enquiries only. Confirm availability with our team before paying.',
   keySkillsTools: 'Key skills / tools',
   project: 'Project:',
   mentorSupportIncluded: 'Mentor support included',
@@ -45,7 +45,7 @@ export const copy = {
   certificate: 'Certificate',
   earnAProfessionalInternshipCertificate: 'Earn a Professional Internship Certificate',
   studentsWhoSuccessfullyCompleteTheInternshipRequirements:
-    'Students who successfully complete the internship requirements and assigned project will receive an internship certificate from Rachry Technologies.',
+    'Submit your capstone, complete all mandatory work and score at least 60%. Rachry Technologies issues your certificate after verifying your work.',
   rachryTechnologies: 'Rachry Technologies',
   certificateOfInternshipCompletion: 'Certificate of Internship Completion',
   thisIsToCertifyThat: 'This is to certify that',

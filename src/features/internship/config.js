@@ -11,6 +11,7 @@ export const GOOGLE_FORM_ENTRY_IDS = {
   year: 'entry.1601629037',
   domain: 'entry.651477932',
   duration: 'entry.8336861',
+  referralCode: 'entry.2016187497',
 };
 
 /** How long to wait for Google to respond before treating the submit as failed. */
@@ -39,26 +40,6 @@ export const INTERNSHIP_CONTACT = {
 export const YEAR_OPTIONS = ['1st Year', '2nd Year', '3rd Year', 'Final Year', 'Graduate'];
 // Kept as already configured in the project. Confirm these match the Google Form.
 export const DURATION_OPTIONS = INTERNSHIP_PLANS.map((plan) => plan.duration);
-// Public Google Form inspected on 9 December 2026. Unsupported choices use email enquiries.
-export const GOOGLE_FORM_DURATIONS = ['1 Month', '2 Months', '3 Months'];
-export const GOOGLE_FORM_DOMAINS = [
-  'Web Development',
-  'App Development',
-  'UI/UX Design',
-  'Digital Marketing',
-  'Python Development',
-  'AI/ML',
-  'Frontend Development',
-  'Backend Development',
-  'Human Resources',
-  'Cyber Security',
-];
-export const needsEmailApplication = (domain, duration) =>
-  Boolean(
-    (domain && !GOOGLE_FORM_DOMAINS.includes(domain)) ||
-    (duration && !GOOGLE_FORM_DURATIONS.includes(duration)),
-  );
-
 /* ==========================================================================
    CONTENT DATA — edit copy here, not in the JSX below
    ========================================================================== */

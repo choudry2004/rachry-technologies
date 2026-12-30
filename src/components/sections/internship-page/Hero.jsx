@@ -1,25 +1,22 @@
-import { Check } from 'lucide-react';
+import { Check, FileText } from 'lucide-react';
 
-import CountReel from '@/components/animations/CountReel.jsx';
 import MotionTitle from '@/components/animations/MotionTitle.jsx';
-import PriceTag from '@/components/sections/internship-page/PriceTag.jsx';
+import { scrollToId } from '@/components/sections/internship-page/support.js';
 import { Icon as UiIcon, Text as UiText } from '@/components/ui';
 import { copy } from '@/data/copy/internship-page.js';
 import { DOMAINS, HERO_TRUST_POINTS } from '@/data/internship.js';
-import { APPLICATIONS_STATUS, PROGRAM_NAME } from '@/features/internship/config.js';
+import {
+  APPLICATIONS_STATUS,
+  INTERNSHIP_PLANS,
+  PROGRAM_NAME,
+} from '@/features/internship/config.js';
 import PrimaryButton from '@/features/internship/PrimaryButton.jsx';
 export default function Hero({ onApply, onExplore }) {
   return (
     <section className="program-chapter" data-stage="">
-      <div className="program-stat">
-        <div>
-          <CountReel value={DOMAINS.length} />
-          <span>{copy.internshipDomains}</span>
-        </div>
-      </div>
-      <div className="relative z-10 mx-auto w-full max-w-[1100px] px-5 text-center sm:px-8 lg:px-12">
+      <div className="relative z-10 min-w-0">
         <p className="type-eyebrow mb-5 uppercase tracking-[0.2em] text-accent sm:mb-6 sm:tracking-[0.3em]">
-          {PROGRAM_NAME}
+          {PROGRAM_NAME} 2027
         </p>
 
         <MotionTitle className="tracking-tight text-ink">
@@ -34,23 +31,18 @@ export default function Hero({ onApply, onExplore }) {
           {APPLICATIONS_STATUS}
           {copy.aPracticalVirtualInternshipProgramDesignedFor}
         </UiText>
-
-        <div className="mx-auto mt-8 inline-flex flex-col items-center rounded-lg border border-line bg-canvas px-8 py-5 sm:mt-10 sm:px-10 sm:py-6">
-          <PriceTag />
-        </div>
-
-        <div className="mx-auto mt-8 flex w-full max-w-md flex-col gap-3 sm:mt-10 sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
+        <div className="program-actions">
           <PrimaryButton onClick={onApply}>{copy.applyForInternship}</PrimaryButton>
           <button
             type="button"
             onClick={onExplore}
-            className="type-control inline-flex w-full items-center justify-center rounded-full border border-line px-7 py-3.5 text-muted transition hover:border-line hover:bg-canvas sm:w-auto"
+            className="type-control rounded-full border border-line px-7 text-ink transition hover:bg-canvas"
           >
             {copy.exploreProgram}
           </button>
         </div>
 
-        <ul className="mx-auto mt-9 grid max-w-2xl grid-cols-1 gap-x-6 gap-y-3 text-left min-[420px]:grid-cols-2 sm:mt-12 sm:grid-cols-3">
+        <ul className="program-perks">
           {HERO_TRUST_POINTS.map((point) => (
             <li key={point} className="type-small flex items-center gap-2 text-muted">
               <UiIcon symbol={Check} className="shrink-0" aria-hidden="true" />
@@ -59,6 +51,32 @@ export default function Hero({ onApply, onExplore }) {
           ))}
         </ul>
       </div>
+      <aside className="program-overview" aria-label="Internship overview">
+        <div className="program-overview-top">
+          <p className="type-eyebrow uppercase tracking-wider">Program overview</p>
+          <div aria-hidden="true" className="program-mosaic">
+            {DOMAINS.map(({ name }) => (
+              <i key={name} />
+            ))}
+          </div>
+        </div>
+        <button type="button" onClick={() => scrollToId('domains')} className="program-browse">
+          Explore {DOMAINS.length} domains
+        </button>
+        <dl>
+          {INTERNSHIP_PLANS.map(({ duration, fee }) => (
+            <div key={duration}>
+              <dt>{duration}</dt>
+              <dd>{fee}</dd>
+            </div>
+          ))}
+        </dl>
+        <a href="/internship-guide-2027.pdf" download className="program-guide">
+          <FileText aria-hidden="true" size={23} />
+          <span>Download 2027 guide</span>
+          <small>PDF</small>
+        </a>
+      </aside>
     </section>
   );
 }

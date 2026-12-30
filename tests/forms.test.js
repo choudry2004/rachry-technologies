@@ -8,10 +8,10 @@ import {
   validateAll,
 } from '../src/features/internship/application.js';
 import { DURATION_OPTIONS, YEAR_OPTIONS } from '../src/features/internship/config.js';
-import { INTERNSHIP_PLANS, needsEmailApplication } from '../src/features/internship/config.js';
+import { INTERNSHIP_PLANS } from '../src/features/internship/config.js';
 import { sendContactEnquiry } from '../src/lib/contact.js';
 
-test('new internship plans show the guide fees and unsupported Google Form choices use email', () => {
+test('new internship plans show the guide fees and all published choices map to Google Forms', () => {
   assert.deepEqual(
     INTERNSHIP_PLANS.map((plan) => [plan.duration, plan.fee]),
     [
@@ -20,13 +20,14 @@ test('new internship plans show the guide fees and unsupported Google Form choic
       ['6 Months', '₹5,000'],
     ],
   );
-  assert.equal(DOMAIN_NAMES.length, 12);
-  assert.equal(DOMAIN_NAMES.includes('Cyber Security'), false);
-  assert.equal(needsEmailApplication('Web Development', '3 Months'), false);
-  assert.equal(needsEmailApplication('Web Development', '6 Months'), true);
-  assert.equal(needsEmailApplication('Data Science', '1 Month'), true);
-  assert.equal(buildPayload({ ...valid(), duration: '6 Months' }), null);
-  assert.equal(buildPayload({ ...valid(), domain: 'Full Stack Development' }), null);
+  assert.equal(DOMAIN_NAMES.length, 20);
+  for (const domain of DOMAIN_NAMES) {
+    for (const duration of ['1 Month', '3 Months', '6 Months']) {
+      const payload = buildPayload({ ...valid(), domain, duration });
+      assert.equal(payload.domain, domain);
+      assert.equal(payload.duration, duration);
+    }
+  }
   assert.ok(validateAll({ ...valid(), duration: '2 Months' }).duration);
 });
 

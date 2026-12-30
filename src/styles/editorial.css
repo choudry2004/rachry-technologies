@@ -119,8 +119,7 @@ footer {
     order: -1;
   }
   .chapter-hero > .sculpture,
-  .chapter-mark,
-  .program-stat {
+  .chapter-mark {
     width: min(72%, 20rem);
     margin-inline: auto;
   }

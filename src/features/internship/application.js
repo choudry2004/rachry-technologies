@@ -3,7 +3,6 @@ import {
   DURATION_OPTIONS,
   GOOGLE_FORM_ACTION,
   GOOGLE_FORM_ENTRY_IDS,
-  needsEmailApplication,
   SUBMIT_TIMEOUT_MS,
   YEAR_OPTIONS,
 } from './config.js';
@@ -79,6 +78,9 @@ export function validateAll(values) {
     const message = validateField(name, values[name]);
     if (message) errors[name] = message;
   });
+  if (values.referralCode?.trim() && !/^[A-Z0-9][A-Z0-9-]{2,31}$/i.test(values.referralCode.trim()))
+    errors.referralCode =
+      'Use 3 to 32 letters, numbers or hyphens, starting with a letter or number.';
   return errors;
 }
 
@@ -87,7 +89,10 @@ export function validateAll(values) {
  * normalizes. Returns null if anything is wrong.
  */
 export function buildPayload(values) {
-  if (needsEmailApplication(values.domain, values.duration)) return null;
+  return buildRegistration(values);
+}
+
+export function buildRegistration(values) {
   if (Object.keys(validateAll(values)).length > 0) return null;
   const payload = {
     fullName: values.fullName.trim(),
@@ -98,6 +103,7 @@ export function buildPayload(values) {
     year: values.year,
     domain: values.domain,
     duration: values.duration,
+    referralCode: (values.referralCode || '').trim().toUpperCase(),
   };
   const complete = FIELD_ORDER.every((name) => payload[name] && GOOGLE_FORM_ENTRY_IDS[name]);
   return complete ? payload : null;

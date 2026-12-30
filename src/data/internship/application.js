@@ -33,7 +33,7 @@ export const PROCESS_STEPS = [
 
 export const PRICING_INCLUDES = [
   '100% Virtual Internship',
-  '24/7 personal mentor support',
+  'Mentor support during published hours',
   'Daily concept-based tasks and weekly Google Meet',
   'Practical project with review',
   'Internship certificate',
@@ -53,7 +53,7 @@ export const FAQS = [
   },
   {
     q: 'How are learning and support organised?',
-    a: 'Learn a concept, practise it through daily tasks, and build your own project. Weekly Google Meet sessions and 24/7 personal mentor support are included. Exact roadmaps depend on domain, duration and progress.',
+    a: 'Learn a concept, practise it through daily tasks, and build your own project. Weekly Google Meet sessions and mentor support during published hours are included. Exact roadmaps depend on domain, duration and progress.',
   },
   {
     q: 'Is the internship completely online?',
@@ -69,7 +69,7 @@ export const FAQS = [
   },
   {
     q: 'What domains are available?',
-    a: 'Web Development, Frontend Development, Backend Development, Full Stack Development, App Development, AI/ML, Data Science, UI/UX Design, Digital Marketing, Digital Media Promoter, Business Development Associate and Human Resources.',
+    a: 'Explore 20 domains across software, emerging technologies, data, design and business. Eight new domains require availability confirmation.',
   },
   {
     q: 'Is mentor support provided?',
@@ -89,7 +89,7 @@ export const FAQS = [
   },
   {
     q: 'How is the certificate awarded?',
-    a: 'Your internship work is verified in full. The certificate is awarded after successful completion and verification of the work.',
+    a: 'Complete the mandatory work, submit your capstone and score at least 60%. We assess concepts (20%), daily work (20%), project results (30%), documentation and presentation (15%), and originality and problem-solving (15%).',
   },
   {
     q: 'What happens after I apply?',

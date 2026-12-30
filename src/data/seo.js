@@ -22,7 +22,7 @@ export const pages = [
   {
     title: 'Online Virtual Internship Program | Rachry Technologies',
     description:
-      'Online internships in 12 domains with 1, 3 and 6-month plans. Daily tasks, mentor support, weekly Google Meet and a certificate after successful completion.',
+      'Explore 20 internship domains for 2027 with 1, 3 and 6-month plans. Daily tasks, mentor support, weekly Google Meet and a certificate after successful completion.',
     path: '/internship',
   },
   {

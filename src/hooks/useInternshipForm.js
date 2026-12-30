@@ -1,14 +1,16 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 
 import { scrollBehavior } from '@/components/animations/useMotionScroll.js';
 import {
   buildPayload,
+  buildRegistration,
   FIELD_ORDER,
   fieldId,
   submitToGoogleForm,
   validateAll,
 } from '@/features/internship/application.js';
-import { INTERNSHIP_PLANS, needsEmailApplication } from '@/features/internship/config.js';
+import { INTERNSHIP_PLANS } from '@/features/internship/config.js';
 const FIELD_BASE =
   'block w-full min-w-0 max-w-full rounded-xl border bg-canvas px-4 py-3 text-ink placeholder:text-muted   sm:py-2.5';
 const FIELD_OK = 'border-line focus:border-accent/60';
@@ -23,25 +25,47 @@ export function useInternshipForm(selectedDomain, onDomainChange) {
     course: '',
     year: '',
     duration: '',
+    referralCode: '',
   });
+  const { search } = useLocation();
+  const [receipt, setReceipt] = useState('');
+  const [invalidCode, setInvalidCode] = useState(false);
+  useEffect(() => {
+    const code = new URLSearchParams(search).get('ref');
+    if (code !== null) {
+      setFields((previous) => ({
+        ...previous,
+        referralCode: code.trim().toUpperCase().slice(0, 33),
+      }));
+      setInvalidCode(false);
+    }
+  }, [search]);
   const [touched, setTouched] = useState({});
   const [attempted, setAttempted] = useState(false);
   const [status, setStatus] = useState('idle'); // idle | submitting | success
   const [submitError, setSubmitError] = useState('');
   const submittingRef = useRef(false);
+  const pending = useRef({});
 
   // Domain lives in the parent so the domain cards can pre-select it.
   const values = useMemo(() => ({ ...fields, domain: selectedDomain }), [fields, selectedDomain]);
-  const emailApplication = needsEmailApplication(values.domain, values.duration);
+  const tracking = import.meta.env.VITE_INTERNSHIP_TRACKING === 'true';
   const selectedFee = INTERNSHIP_PLANS.find((plan) => plan.duration === values.duration)?.fee;
   const allErrors = useMemo(() => validateAll(values), [values]);
 
   // Errors appear only after the field was touched or a submit was attempted,
   // and disappear automatically once the value is corrected.
-  const errorFor = (name) => (touched[name] || attempted ? allErrors[name] || '' : '');
+  const errorFor = (name) =>
+    name === 'referralCode' && invalidCode
+      ? 'This code is inactive or unknown. Check it with your referrer or clear it to apply directly.'
+      : touched[name] || attempted
+        ? allErrors[name] || ''
+        : '';
 
   const handleChange = (name) => (event) => {
     const { value } = event.target;
+    if (name === 'referralCode') setInvalidCode(false);
+    setSubmitError('');
     if (name === 'domain') onDomainChange(value);
     else setFields((prev) => ({ ...prev, [name]: value }));
   };
@@ -70,16 +94,16 @@ export function useInternshipForm(selectedDomain, onDomainChange) {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
-    if (submittingRef.current || emailApplication) return; // block unsupported provider options
+    if (submittingRef.current) return; // block unsupported provider options
 
     setAttempted(true);
-    const firstInvalid = FIELD_ORDER.find((name) => allErrors[name]);
+    const firstInvalid = [...FIELD_ORDER, 'referralCode'].find((name) => allErrors[name]);
     if (firstInvalid) {
       focusField(firstInvalid);
       return;
     }
 
-    const payload = buildPayload(values);
+    const payload = tracking ? buildRegistration(values) : buildPayload(values);
     if (!payload) {
       setSubmitError(
         'Something is wrong with the details entered. Please check the form and try again.',
@@ -91,12 +115,30 @@ export function useInternshipForm(selectedDomain, onDomainChange) {
     setSubmitError('');
     setStatus('submitting');
     try {
-      await submitToGoogleForm(payload);
+      if (tracking) {
+        const key = JSON.stringify(payload);
+        if (pending.current.key !== key) pending.current = { key, id: crypto.randomUUID() };
+        const response = await fetch('/api/internship', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...payload, id: pending.current.id }),
+          signal: AbortSignal.timeout(20000),
+        });
+        const result = await response.json();
+        if (response.status === 422 && result.error === 'referral') {
+          setInvalidCode(true);
+          setStatus('idle');
+          focusField('referralCode');
+          return;
+        }
+        if (!response.ok || result.receipt !== pending.current.id) throw Error('No receipt');
+        setReceipt(result.receipt);
+      } else await submitToGoogleForm(payload);
       setStatus('success');
     } catch {
       setStatus('idle');
       setSubmitError(
-        'We could not submit your application. Please check your internet connection and try again.',
+        'We could not confirm receipt. Retry with the same details or contact the team before paying.',
       );
     } finally {
       submittingRef.current = false;
@@ -104,10 +146,11 @@ export function useInternshipForm(selectedDomain, onDomainChange) {
   };
 
   return {
+    tracking,
+    receipt,
     controlProps,
     errorFor,
     handleSubmit,
-    emailApplication,
     values,
     submitError,
     status,

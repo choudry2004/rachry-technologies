@@ -49,3 +49,8 @@ test('Counter exposes its value once and hides animated digits', () => {
 });
 test('class composition keeps order and skips absent classes', () =>
   assert.equal(classes('tile', false, null, 'selected'), 'tile selected'));
+
+test('each internship field has a visible label', async () => {
+  const { internshipFields } = await vite.ssrLoadModule('/src/data/form-fields.js');
+  for (const field of internshipFields) assert.ok(field.label?.trim(), field.name);
+});

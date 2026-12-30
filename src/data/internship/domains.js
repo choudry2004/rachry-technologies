@@ -22,7 +22,7 @@ export const DOMAINS = [
   },
   {
     icon: Smartphone,
-    name: 'App Development',
+    name: 'Mobile App Development',
     desc: 'Learn how mobile apps are planned, built and connected to data.',
     skills: [
       'JavaScript / Dart basics',
@@ -55,7 +55,7 @@ export const DOMAINS = [
   },
   {
     icon: Brain,
-    name: 'AI/ML',
+    name: 'Artificial Intelligence & Machine Learning',
     desc: 'Learn the basics of AI and machine learning through hands-on work.',
     skills: ['Python for AI/ML', 'Data handling', 'ML fundamentals', 'Model building basics'],
     project: 'Build a practical AI/ML project.',
@@ -76,7 +76,7 @@ export const DOMAINS = [
   },
   {
     icon: UserCog,
-    name: 'Human Resources',
+    name: 'Human Resources (HR)',
     desc: 'Learn how organizations hire, onboard and support their people.',
     skills: [
       'Recruitment basics',
@@ -88,7 +88,7 @@ export const DOMAINS = [
   },
   {
     icon: Lock,
-    name: 'Digital Media Promoter',
+    name: 'Digital Media & Content Creation',
     desc: 'Learn to plan posts and short videos, engage audiences and track content performance.',
     skills: ['Content planning', 'Canva', 'Short video editing', 'Performance tracking'],
     project: 'Create a content calendar or promotion campaign.',
@@ -112,4 +112,71 @@ DOMAINS.push(
   },
 );
 
+DOMAINS.push(
+  {
+    icon: Server,
+    name: 'DevOps & Cloud Computing',
+    desc: 'Automate builds and deploy services in the cloud.',
+    skills: ['Linux', 'Docker', 'CI/CD'],
+    project: 'Deploy an app with an automated pipeline.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Braces,
+    name: 'Blockchain Development',
+    desc: 'Explore transactions and smart contracts on a test network.',
+    skills: ['Solidity', 'Ethereum', 'Remix'],
+    project: 'Build a certificate verification prototype.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Lock,
+    name: 'Cyber Security',
+    desc: 'Learn to recognise risks and protect systems in practice labs.',
+    skills: ['Networking', 'Linux', 'Security monitoring'],
+    project: 'Document a defensive security assessment.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Monitor,
+    name: 'Software Testing & Quality Assurance',
+    desc: 'Design test cases and report reproducible defects.',
+    skills: ['Manual testing', 'API tests', 'Automation'],
+    project: 'Create a regression test suite.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Keyboard,
+    name: 'Data Analytics & Business Intelligence',
+    desc: 'Turn raw data into decisions for a business team.',
+    skills: ['Excel', 'SQL', 'Power BI'],
+    project: 'Build an interactive sales dashboard.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Brain,
+    name: 'Generative AI & AI Application Development',
+    desc: 'Build applications that retrieve answers from documents.',
+    skills: ['Python', 'Embeddings', 'Model APIs'],
+    project: 'Create a document question-answering assistant.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Smartphone,
+    name: 'Internet of Things (IoT)',
+    desc: 'Connect sensors to a dashboard in simulation.',
+    skills: ['ESP32', 'MQTT', 'Wokwi'],
+    project: 'Simulate an energy monitor.',
+    enquiryOnly: true,
+  },
+  {
+    icon: Braces,
+    name: 'Software Development (Python / Java / C#)',
+    desc: 'Choose one language and practise software design and testing.',
+    skills: ['OOP', 'Data structures', 'SQL'],
+    project: 'Build an inventory management system.',
+    enquiryOnly: true,
+  },
+);
+export const ENQUIRY_DOMAINS = DOMAINS.filter((d) => d.enquiryOnly).map((d) => d.name);
 export const DOMAIN_NAMES = DOMAINS.map((d) => d.name);

@@ -58,7 +58,7 @@ export const internshipFields = [
   },
   {
     name: 'duration',
-    label: intern.duration,
+    label: intern.internshipDuration,
     options: DURATION_OPTIONS,
     placeholder: intern.selectDuration,
   },
